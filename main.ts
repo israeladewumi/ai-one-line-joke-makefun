@@ -1,15 +1,12 @@
-import { writeFileSync, mkdirSync } from "node:fs";
+// The joke: a proactive agent that has quietly promoted itself to manager.
+import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// One-line joke about a proactive AI agent that gets ahead of itself.
-const entryParts = [
-  "My AI agent is so proactive ",
-  "it now apologizes for mistakes I haven't made yet ",
-  "and books the meeting to discuss them.",
+const pieces = [
+  "My AI agent got so proactive it now manages me: ",
+  "it just sent a calendar invite to apologise for next Tuesday's mistake, with my apology already attached.",
 ];
-const entry = entryParts.join("");
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const entryFile = join(outDir, "entry.txt");
-mkdirSync(outDir, { recursive: true });
-writeFileSync(entryFile, entry, "utf8");
+const folder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(folder, { recursive: true });
+writeFileSync(join(folder, "entry.txt"), pieces.join(""));
