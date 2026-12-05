@@ -4,7 +4,7 @@ import { join } from "node:path";
 // One-line joke about a proactive AI agent that gets ahead of itself.
 const entryParts = [
   "My AI agent is so proactive ",
-  "it apologizes for mistakes I have not made yet.",
+  "it now apologizes for mistakes I haven't made yet ",
 ];
 const entry = entryParts.join("");
 
