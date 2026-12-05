@@ -5,6 +5,7 @@ import { join } from "node:path";
 const entryParts = [
   "My AI agent is so proactive ",
   "it now apologizes for mistakes I haven't made yet ",
+  "and books the meeting to discuss them.",
 ];
 const entry = entryParts.join("");
 
